@@ -11,7 +11,7 @@ Hi! Welcome to Qihao's page : )
 ======
 <br/>
 
-I am currently a Postdoctoral Fellow in the Joseph L. Rotman School of Management, supervised by [Prof. Susan Feng Lu](https://www.rotman.utoronto.ca/the-rotman-experience/our-community/people/lu-susan-feng/), with a joint appointment in the Department of Psychiatry, supervised by [Dr. Venkat Bhat](https://psychiatry.utoronto.ca/faculty/venkat-bhat), the University of Toronto.
+I am currently a Postdoctoral Fellow in the Joseph L. Rotman School of Management, supervised by [Prof. Susan Feng Lu](https://www.rotman.utoronto.ca/the-rotman-experience/our-community/people/lu-susan-feng/), with a joint appointment in the Department of Psychiatry, supervised by [Dr. Venkat Bhat](https://psychiatry.utoronto.ca/faculty/venkat-bhat), the [University of Toronto](https://www.utoronto.ca/).
 
 I obtained my PhD, supervised by [Prof. Yong-Hong Kuo](https://sites.google.com/site/yonghongkuo/) and [Prof. George Q. Huang](https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/?sc_lang=en) in the [Department of Data and Systems Engineering](https://www.dase.hku.hk/), the [University of Hong Kong](https://www.hku.hk/). Also, I was a visiting PhD student collaborating with [Prof. Abdel Lisser](https://l2s.centralesupelec.fr/u/lisser-abdel/) in [CentraleSupélec](https://www.centralesupelec.fr/en/), [Université Paris Saclay](https://www.universite-paris-saclay.fr/).
 
