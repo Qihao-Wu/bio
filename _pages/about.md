@@ -38,11 +38,6 @@ Works in Progress
   * Best Student Poster Award at the International Conference on Primary Care Ecosystem, March 2024, Hong Kong.
 
 
-3. Explainable Used Car Pricing: A Machine Learning Framework with Analysis of Marginal Effects
-  * Accepted.
-  * Present at European Conference on Operational Research, July 2024, Copenhagen.
-
-
 <br/><br/>
 
 
