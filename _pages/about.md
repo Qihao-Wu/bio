@@ -33,7 +33,7 @@ Works in Progress
   * The First Place Award in the Research Presentation Competition organized by the University of Liverpool, June 2025, Liverpool.
 
 
-2. Robust Inpatient Management with Patient Redirects
+2. Inpatient Spillover: A Distributionally Robust Chance-constrained Optimization Approach
   * Poster at INFORMS Annual Meeting, October 2024, Seattle.
   * Best Student Poster Award at the International Conference on Primary Care Ecosystem, March 2024, Hong Kong.
 
